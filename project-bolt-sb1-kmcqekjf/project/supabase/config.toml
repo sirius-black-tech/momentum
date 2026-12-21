@@ -1,0 +1,4 @@
+# Supabase Edge Functions configuration
+
+[functions.ai-replan]
+verify_jwt = true
